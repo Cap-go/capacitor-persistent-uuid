@@ -110,6 +110,16 @@ console.log(replacement.id);
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-native-biometric`](https://github.com/Cap-go/capacitor-native-biometric) ([docs](https://capgo.app/docs/plugins/native-biometric/)) — Single app-scoped UUID persisted natively across reinstalls (`getId` / `resetId`). Narrow single-purpose alternative if you only need a stable reinstall-surviving device/app identifier.
+- [`@capgo/capacitor-secure-storage`](https://github.com/Cap-go/capacitor-secure-storage) ([docs](https://capgo.app/docs/plugins/secure-storage/)) — If you only need a single reinstall-surviving app UUID, use `capacitor-persistent-uuid`; for arbitrary encrypted key-value secrets, use `capacitor-secure-storage`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`getId(...)`](#getid)
