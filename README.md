@@ -108,8 +108,6 @@ console.log(replacement.id);
 - Web stores the UUID in localStorage. It is a development fallback, not a reinstall-resistant identifier.
 - This is not a hardware identifier and does not survive factory reset, user account removal, Keychain clearing, or an explicit resetId() call.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -119,6 +117,8 @@ console.log(replacement.id);
 - [`@capgo/capacitor-secure-storage`](https://github.com/Cap-go/capacitor-secure-storage) ([docs](https://capgo.app/docs/plugins/secure-storage/)) — If you only need a single reinstall-surviving app UUID, use `capacitor-persistent-uuid`; for arbitrary encrypted key-value secrets, use `capacitor-secure-storage`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
